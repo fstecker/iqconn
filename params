@@ -1,0 +1,75 @@
+RFA_00_6E6F742D736574202020202020202020 --- Pilot
+RFA_01_6E6F742D736574202020202020202020 --- Glider Type
+RFA_02_6E6F742D736574202020202020202020 --- Glider ID
+RFA_03_0000 --- units
+RFA_04_0305 --- flags
+RFA_05_01 --- record interval [s]
+? RFA_06_3CE7FFFF --- -6340
+RFA_07_05 --- digital vario [s]
+RFA_08_2003 --- 800 --- climb frequency [Hz]
+RFA_09_5802 --- 600 --- sink frequency [Hz]
+RFA_0a_0A00 --- 10 --- climb threshold [cm/s]
+RFA_0b_CEFF --- -50 --- sink threshold [cm/s]
+RFA_0c_18FC --- -1000 --- sink alarm [cm/s]
+RFA_0d_03 --- 3 --- frequency adjustment
+RFA_0e_04 --- 4 --- pitch adjustment
+? RFA_0f_0000 --- 0
+? RFA_10_05 --- 5
+RFA_11_01 --- 1 --- digital filter (0 to 5 ?)
+RFA_12_00 --- 0 --- volume [0-4]
+RFA_13_01 --- 1 --- Time zone [h]
+RFA_14_3004FEFF --- -130000 --- Pressure correction [mPa]
+RFA_15_3200 --- 50 --- LT threshold [cm/s]
+? RFA_16_3C --- 60
+RFA_1a_4103 --- 833 --- Stall alarm [cm/s]
+RFA_1c_64 --- 100 --- Speed correction
+RFA_22_CEFF --- -50 --- Pre-Thermal threshold [cm/s]
+
+{"Pilot", "Glider Type", "Glider ID", NULL, NULL, "Record Interval [s]", NULL, "Digital Vario [s]", "Climb Frequency [Hz]", "Sink Frequency [Hz]", "Climb Threshold [cm/s]", "Sink Threshold [cm/s]", "Sink Alarm [cm/s]", "Frequency Adjustment", "Pitch Adjustment", NULL, NULL, "Digital Filter", "Volume", "Time Zone [h]", "Pressure Correction [mPa]", "LT Threshold [cm/s]", NULL, NULL, NULL, NULL, "Stall Alarm [cm/s]", "Speed Correction", "Pre-Thermal Threshold [cm/s]"}
+
+bit  = function (off/on)
+0001 =
+0002 =
+0004 = record mode (man/auto)
+0008 = Stall alarm (off/on)
+0010 =
+0020 = Pre-Thermal alarm (off/on)
+0040 =
+0080 =
+0100 =
+0200 = pitch mode (linear/exponential)
+0400 = Sink alarm (off/on)
+0800 =
+1000 = ALT display (ALT1/ALT2)
+2000 = ALT3 display (ALT3/TIME)
+4000 = ALT2
+8000 = ALT2 (00 = GPS, 01 = flight level, 10 = ALT1 m/ft inverse, 11 = rel)
+
+units:
+0100 = altitude (m/ft)
+0800 = temperature (°C/°F)
+4000 = speed
+8000 = speed (00 = km/h, 01 = kts, 10 = mph)
+
+missing:
+	 ALT/VAR/1/2/3/4 display
+	 Battery Type
+
+RPA_00_6E1C0000
+RPA_01_01
+RPA_02_1B05
+RPA_03_01
+RPA_04_04040404
+RPA_05_05070A0F
+RPA_06_05070A0F
+RPA_07_0A080604
+RPA_08_080B0D0E
+RPA_09_78838A8E9395999EA4AA
+RPA_0a_889497999A9B9B9B9C9C
+RPA_0b_00000000000000000000
+RPA_0c_B80B0000
+RPA_0d_9600
+RPA_0e_1601
+RPA_0f_78
+RPA_10_0A00
+RPA_11_1601
